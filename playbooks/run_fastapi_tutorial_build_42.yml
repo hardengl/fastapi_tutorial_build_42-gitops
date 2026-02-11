@@ -1,0 +1,7 @@
+---
+- name: Run fastapi_tutorial_build_42
+  hosts: all
+
+
+  roles:
+    - fastapi_tutorial_build_42
